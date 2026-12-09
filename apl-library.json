@@ -1,20 +1,20 @@
 {
-  "name": "pynwb",
-  "package": "pynwb",
-  "version": "1.0.0",
-  "title": "مكتبة pynwb — مكتبة pynwb للغة APL للغة APL",
-  "description": "مكتبة pynwb للغة APL. كلمات عربية للغة APL تلف حزمة pynwb.",
-  "entry": "pynwb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pynwb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pynwb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pynwb"
+ "name": "pynwb",
+ "package": "pynwb",
+ "version": "1.0.0",
+ "title": "مكتبة pynwb للغة APL",
+ "description": "مكتبة pynwb للغة APL. كلمات عربية للغة APL تلف حزمة pynwb.",
+ "entry": "pynwb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pynwb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pynwb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pynwb"
 }
